@@ -1,4 +1,4 @@
-# 🚖 Ola Ride Cancellation Analysis & Dashboard
+# 🚖 Ola Dashboard Using SQL & Power BI
 
 ### 📊 Project Overview
 This project analyzes a dataset of **2,0000+ Ola bookings** to understand ride volume trends, booking cancellations, and revenue loss. By utilizing **SQL** for data manipulation and **Power BI** for visualization, I identified key reasons for ride cancellations and developed a dashboard to assist stakeholders in reducing cancellation rates by approximately **10%**.
