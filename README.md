@@ -47,4 +47,4 @@ PowerBI/ - The .pbix file containing the interactive dashboard.
 
 Screenshots/ - Images of the dashboard and key SQL outputs.
 
-Created by [Your Name]
+Created by Abhi Pandey
